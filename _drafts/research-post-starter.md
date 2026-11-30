@@ -25,7 +25,7 @@ This is an unpublished writing scaffold in `_drafts/`. Replace the instructional
 
 Start with a concrete question, explain why it matters, and state the main finding in a few sentences. Give the reader enough intuition to follow the technical sections.
 
-Introduce related work where it helps the explanation. For example, this citation points to your existing AIDO.Cell paper.<d-cite key="ho2024aidocell"></d-cite>
+Introduce related work where it helps the explanation. For example, this citation points to your existing GB.Cell paper.<d-cite key="ho2024aidocell"></d-cite>
 
 ## The method
 
@@ -50,7 +50,7 @@ Use a collapsible note for derivations or implementation details that readers ca
 
 Place each figure next to the claim it supports. Give its caption enough context to understand the axes, comparison, and takeaway.
 
-{% include figure.liquid path="assets/pics/aidocell.png" class="img-fluid rounded" alt="Existing AIDO.Cell project illustration" caption="An existing project image used to demonstrate figure formatting. Replace it with the figure for your post." %}
+{% include figure.liquid path="assets/pics/aidocell.png" class="img-fluid rounded" alt="Existing GB.Cell project illustration" caption="An existing project image used to demonstrate figure formatting. Replace it with the figure for your post." %}
 
 A small table can be written directly in Markdown:
 

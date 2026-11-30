@@ -6,7 +6,7 @@ papers:
     paper_pdf: "https://www.biorxiv.org/content/10.1101/2025.11.09.687403v3"
     selected: y
 
-  - title: "AIDO.Tissue: Spatial Cell-Guided Pretraining for Scalable Spatial Transcriptomics Foundation Model"
+  - title: "GB.Tissue: Spatial Cell-Guided Pretraining for Scalable Spatial Transcriptomics Foundation Model"
     authors: "Jing Gong*, Yixuan Wang*, <b>Nicholas Ho</b>, Xingyi Cheng, Le Song, Eric Xing."
     venue: "bioRxiv, 2025."
     paper_pdf: "https://www.biorxiv.org/content/10.1101/2025.07.04.663102v1"

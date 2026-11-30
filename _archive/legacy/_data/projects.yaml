@@ -24,7 +24,7 @@ projects:
     url: "https://www.biorxiv.org/content/10.1101/2024.12.01.625444v1"
     selected: y
 
-  - title: "AIDO.Tissue: Spatial Cell-Guided Pretraining for Scalable Spatial Transcriptomics Foundation Model"
+  - title: "GB.Tissue: Spatial Cell-Guided Pretraining for Scalable Spatial Transcriptomics Foundation Model"
     subtitle: "bioRxiv, 2025."
     thumbnail: "assets/aidotissue.png"
     url: "https://www.biorxiv.org/content/10.1101/2025.07.04.663102v1"

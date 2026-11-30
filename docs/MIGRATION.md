@@ -21,7 +21,7 @@
 
 The initial migration preserved author order, equal-contribution markers, venues (with years separated into their BibTeX field), project descriptions, paper/code links, and experience descriptions. The old bio’s time-sensitive “third year” wording was shortened to “PhD student”. Dates already encoded in source venues or paper identifiers supplied publication years. The molecular-dynamics paper is listed as 2022 and CyanoPATH as 2021.
 
-Subsequent user-directed edits added NSF GRFP funding and the GenBio.AI internship, revised the bio and profile photo, and updated HEIMDALL to Cell Systems (2026), AIDO.Tissue to the ICML 2025 GenBio Workshop, and perturbation evaluation links to v2. The verifier explicitly maps that superseded v1 URL to v2 while preserving the original archive. CV and blog navigation are temporarily hidden; their URLs still work. Latest Posts currently displays an unlinked “Soon!” placeholder.
+Subsequent user-directed edits added NSF GRFP funding and the GenBio.AI internship, revised the bio and profile photo, and updated HEIMDALL to Cell Systems (2026), GB.Tissue to the ICML 2025 GenBio Workshop, and perturbation evaluation links to v2. The verifier explicitly maps that superseded v1 URL to v2 while preserving the original archive. CV and blog navigation are temporarily hidden; their URLs still work. Latest Posts currently displays an unlinked “Soon!” placeholder.
 
 The old homepage used a double-dagger legend although the author lists used asterisks; the migrated legend consistently uses asterisks.
 

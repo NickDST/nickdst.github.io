@@ -107,7 +107,7 @@ For **EMBER**, we chose to sample 1280 genes per cell, where 1024 genes are samp
 {% details Why sample genes rather than use the full transcriptome? %}
 Single-cell data is a tabular datatype that contains counts for usually 20K or more genes. One challenge of single-cell data is that it is incredibly sparse, usually 90% of measured genes have no expression.
 
-It is arguable that maybe training on the full 20K transcriptome may capture more information, and we did that before with [AIDO.Cell](https://www.biorxiv.org/content/10.1101/2024.11.28.625303v1), but applying the attention mechanism over all 20K genes made the computational trade-offs quite large.
+It is arguable that maybe training on the full 20K transcriptome may capture more information, and we did that before with [GB.Cell](https://www.biorxiv.org/content/10.1101/2024.11.28.625303v1), but applying the attention mechanism over all 20K genes made the computational trade-offs quite large.
 
 Just taking the 1024 expressed genes as input has empirically worked quite well for capturing an estimate of cell state.
 {% enddetails %}

@@ -36,11 +36,11 @@ latest_posts: {"enabled": false, "scrollable": false, "limit": 3}
           <span>Trained and evaluated diffusion, flow-matching, schrodinger-bridge and graph neural network models.</span>
         </li>
         <li>
-          <a class="research-project-name" href="https://www.biorxiv.org/content/10.1101/2024.11.28.625303v1">AIDO.Cell</a> —
+          <a class="research-project-name" href="https://www.biorxiv.org/content/10.1101/2024.11.28.625303v1">GB.Cell</a> —
           <span>Led a team for 600M-parameter single-cell foundation model for scaling pretraining with minimal priors.</span>
         </li>
         <li>
-          <a class="research-project-name" href="https://www.biorxiv.org/content/10.1101/2024.12.01.625444v1">AIDO.DNA</a> —
+          <a class="research-project-name" href="https://www.biorxiv.org/content/10.1101/2024.12.01.625444v1">GB.DNA</a> —
           <span>In charge of pretraining 7B-parameter genome foundation model on 256 A100 GPUs for variant effect prediction and sequence generation.</span>
         </li>
         <li>
