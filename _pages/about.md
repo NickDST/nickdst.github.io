@@ -32,16 +32,16 @@ latest_posts: {"enabled": false, "scrollable": false, "limit": 3}
           <a href="https://x.com/eigenNick/status/2117336472852553806">(Video Explainer)</a>
         </li>
         <li>
-          <a class="research-project-name" href="https://www.biorxiv.org/content/10.64898/2026.02.18.706454v2">Cell Perturbation Benchmarking</a> —
-          <span>Trained and evaluated diffusion, flow-matching, schrodinger-bridge and graph neural network models.</span>
-        </li>
-        <li>
           <a class="research-project-name" href="https://www.biorxiv.org/content/10.1101/2024.11.28.625303v1">GB.Cell</a> —
-          <span>Led a team for 600M-parameter single-cell foundation model for scaling pretraining with minimal priors.</span>
+          <span>Led development of 3M- to 600M-parameter full-transcriptome models, scaling training to 256 H100 GPUs.</span>
         </li>
         <li>
           <a class="research-project-name" href="https://www.biorxiv.org/content/10.1101/2024.12.01.625444v1">GB.DNA</a> —
-          <span>In charge of pretraining 7B-parameter genome foundation model on 256 A100 GPUs for variant effect prediction and sequence generation.</span>
+          <span>Led pretraining of a 7B-parameter genome foundation model, achieving SOTA on several DNA sequence evaluations and variant effect prediction.</span>
+        </li>
+        <li>
+          <a class="research-project-name" href="https://www.biorxiv.org/content/10.64898/2026.02.18.706454v2">Cell Perturbation Benchmarking</a> —
+          <span>Trained and evaluated diffusion, flow-matching, schrodinger-bridge and graph neural network models.</span>
         </li>
         <li>
           <a class="research-project-name" href="https://www.biorxiv.org/content/10.1101/2025.11.09.687403v3">HEIMDALL</a> —
