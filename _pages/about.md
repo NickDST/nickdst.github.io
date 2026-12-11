@@ -32,8 +32,8 @@ latest_posts: {"enabled": false, "scrollable": false, "limit": 3}
           <a href="https://x.com/eigenNick/status/2117336472852553806">(Video Explainer)</a>
         </li>
         <li>
-          <a class="research-project-name" href="https://www.biorxiv.org/content/10.1101/2024.11.28.625303v1">GB.Cell</a> —
-          <span>Led development of 3M- to 600M-parameter full-transcriptome models, scaling training to 256 H100 GPUs.</span>
+          <a class="research-project-name" href="https://www.biorxiv.org/content/10.1101/2024.11.28.625303v1">GB.Cell (formerly AIDO.Cell)</a> —
+          <span>Led development of a family of 3M- to 600M-parameter full-transcriptome models, scaling training to 256 H100 GPUs.</span>
         </li>
         <li>
           <a class="research-project-name" href="https://www.biorxiv.org/content/10.1101/2024.12.01.625444v1">GB.DNA</a> —
